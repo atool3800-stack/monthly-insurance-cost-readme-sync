@@ -1,0 +1,61 @@
+resource_id,service,region,monthly_cost_aud,usage_hours,owner,notes
+res-1046,EKS,us-east-1,865.11,180,underwriting,Data warehouse feed
+res-1442,EBS,ap-southeast-1,383.27,252,actuarial,Dev/test environment
+res-1596,EC2,ap-southeast-2,1125.18,417,compliance,Pre-prod staging
+res-1839,ELB,ap-southeast-2,395.77,336,risk-analytics,Dev/test environment
+res-1888,EC2,eu-west-1,781.54,730,claims-data,Production workload
+res-1938,EBS,australia-east,973.39,718,underwriting,Production workload
+res-2108,EC2,ap-southeast-2,30.14,271,fin-core,Insurance claims pipeline
+res-2116,S3,ap-southeast-2,17.29,112,compliance,Archival storage
+res-2311,Lambda,us-east-1,182.8,51,underwriting,Realtime underwriting scoring
+res-2554,EC2,ap-southeast-2,652.54,696,compliance,Dev/test environment
+res-2730,EC2,australia-east,358.16,542,fin-core,Pre-prod staging
+res-2888,EC2,ap-southeast-2,1044.3,133,claims-data,Dev/test environment
+res-3114,Lambda,ap-southeast-1,606.7,558,claims-data,Data warehouse feed
+res-3119,EC2,ap-southeast-2,1046.5,544,fin-core,Insurance claims pipeline
+res-3219,EKS,ap-southeast-1,180.22,679,risk-analytics,Data warehouse feed
+res-3341,EC2,ap-southeast-2,1161.31,342,underwriting,Realtime underwriting scoring
+res-3477,RDS,australia-east,672.94,362,claims-data,Customer portal
+res-3592,CloudWatch,ap-southeast-2,1033.82,104,actuarial,Disaster recovery standby
+res-3821,Lambda,eu-west-1,890.34,557,claims-data,Pre-prod staging
+res-3935,EC2,ap-southeast-2,54.55,622,risk-analytics,Monthly batch processing
+res-3980,EC2,ap-southeast-2,137.04,103,compliance,Production workload
+res-4103,Lambda,us-west-2,370.37,167,claims-data,Pre-prod staging
+res-4282,RDS,us-west-2,898.03,571,compliance,Pre-prod staging
+res-4458,EC2,ap-southeast-2,23.19,120,actuarial,Monthly batch processing
+res-4751,EC2,ap-southeast-2,855.47,94,risk-analytics,Dev/test environment
+res-4958,Lambda,ap-southeast-1,601.16,395,risk-analytics,Monthly batch processing
+res-5051,EBS,australia-east,288.35,643,compliance,Disaster recovery standby
+res-5053,ELB,ap-southeast-2,749.84,683,risk-analytics,Regulatory reporting
+res-5365,CloudWatch,australia-east,891.42,671,actuarial,Dev/test environment
+res-5519,Lambda,eu-west-1,1170.37,437,claims-data,Archival storage
+res-5524,CloudWatch,us-east-1,958.11,461,underwriting,Monthly batch processing
+res-5710,Lambda,ap-southeast-2,566.89,7,risk-analytics,Pre-prod staging
+res-5840,EBS,us-east-1,788.3,88,fin-core,Realtime underwriting scoring
+res-5846,Lambda,eu-west-1,1164.64,302,underwriting,Realtime underwriting scoring
+res-5982,EC2,ap-southeast-2,602.23,283,claims-data,Disaster recovery standby
+res-6079,S3,australia-east,659.63,65,fin-core,Insurance claims pipeline
+res-6286,EC2,ap-southeast-2,290.08,17,fin-core,Insurance claims pipeline
+res-6385,RDS,ap-southeast-2,892.72,461,risk-analytics,Archival storage
+res-6532,EKS,us-west-2,55.0,191,actuarial,Realtime underwriting scoring
+res-6581,CloudWatch,ap-southeast-2,1129.98,466,risk-analytics,Insurance claims pipeline
+res-6677,S3,ap-southeast-2,584.83,664,fin-core,Actuarial modelling
+res-7356,EC2,ap-southeast-2,192.37,361,fin-core,Regulatory reporting
+res-7673,ELB,ap-southeast-2,659.03,364,risk-analytics,Archival storage
+res-7711,EC2,us-west-2,735.37,592,claims-data,Customer portal
+res-7794,S3,australia-east,563.04,375,fin-core,Regulatory reporting
+res-8021,Lambda,ap-southeast-2,1103.44,480,underwriting,Pre-prod staging
+res-8115,EC2,australia-east,796.43,191,actuarial,Insurance claims pipeline
+res-8288,RDS,ap-southeast-2,224.77,147,fin-core,Insurance claims pipeline
+res-8408,ELB,ap-southeast-2,211.23,123,fin-core,Archival storage
+res-8525,EKS,us-east-1,191.8,635,claims-data,Production workload
+res-8684,ELB,ap-southeast-2,38.08,236,actuarial,Actuarial modelling
+res-8863,RDS,ap-southeast-2,1192.53,184,actuarial,Customer portal
+res-8942,RDS,ap-southeast-2,1173.31,601,fin-core,Regulatory reporting
+res-8966,CloudWatch,australia-east,464.27,737,risk-analytics,Customer portal
+res-9049,EBS,ap-southeast-2,517.43,81,actuarial,Realtime underwriting scoring
+res-9350,CloudWatch,australia-east,394.25,304,actuarial,Actuarial modelling
+res-9486,S3,eu-west-1,254.61,740,claims-data,Realtime underwriting scoring
+res-9692,EC2,ap-southeast-2,573.02,418,actuarial,Archival storage
+res-9703,S3,us-west-2,132.81,200,claims-data,Dev/test environment
+res-9915,EKS,ap-southeast-2,859.79,716,claims-data,Production workload
